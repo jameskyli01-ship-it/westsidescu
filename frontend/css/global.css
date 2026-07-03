@@ -1,0 +1,144 @@
+/* ---------- WestSide SCU Global Styles ---------- */
+:root {
+  /* Original color palette */
+  --white: #FFFFFF;
+  --gray-50: #F8FAFC;
+  --gray-100: #F1F5F9;
+  --gray-200: #E2E8F0;
+  --gray-600: #475569;
+  --gray-800: #1E293B;
+
+  /* Background & surface (light mode) */
+  --bg-body: var(--gray-50);
+  --bg-card: var(--white);
+  --bg-sidebar: #0B1D3A;
+  --bg-topbar: var(--white);
+  --bg-input: var(--white);
+
+  /* Text */
+  --text-primary: var(--gray-800);
+  --text-secondary: var(--gray-600);
+  --text-on-dark: var(--white);
+  --text-muted: #94A3B8;
+
+  /* Brand */
+  --navy: #0B1D3A;
+  --navy-light: #12294A;
+  --teal: #00A86B;
+  --teal-hover: #008F5A;
+
+  /* Status */
+  --red: #DC2626;
+  --green: #16A34A;
+
+  /* Borders & shadows */
+  --border-color: var(--gray-200);
+  --shadow: 0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.06);
+
+  /* Misc */
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--teal);
+  color: var(--white, #FFFFFF);
+}
+.btn-primary:hover {
+  background-color: var(--teal-hover);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--teal);
+  color: var(--teal);
+}
+.btn-outline:hover {
+  background-color: var(--teal);
+  color: var(--white, #FFFFFF);
+}
+
+.btn-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  background: var(--bg-card);
+  border: 2px solid var(--border-color);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.btn-google:hover {
+  background: var(--bg-body);
+  border-color: #cbd5e1;
+}
+.btn-google img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Utility */
+.text-center { text-align: center; }
+.mt-2 { margin-top: 2rem; }
+.mb-2 { margin-bottom: 2rem; }
+
+/* Responsive base */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+  .btn {
+    padding: 0.65rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}

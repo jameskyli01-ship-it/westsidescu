@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - WestSide SCU</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/signup.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <script src="js/dark-mode.js"></script>
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <div class="logo">WestSide<span>SCU</span></div>
+      <h2>Create your account</h2>
+      <p>Start your journey in community trust.</p>
+
+      <!-- Google sign‑up -->
+      <a href="/login/google" class="btn btn-google" style="width:100%;">
+        <img src="https://developers.google.com/identity/images/g-logo.png" alt="Google">
+        Sign up with Google
+      </a>
+
+      <div class="divider"><span>or use email</span></div>
+
+      <!-- Error message (if any) -->
+      {% if request.args.get('error') %}
+  <div class="auth-error">{{ request.args.get('error') }}</div>
+      {% endif %}
+
+      <form class="auth-form" action="/signup/email" method="POST">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Full name" required>
+          <span class="error-message"></span>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Email address" required>
+          <span class="error-message"></span>
+        </div>
+        <div class="form-group">
+          <input type="password" name="password" placeholder="Password" required minlength="8">
+          <span class="error-message"></span>
+        </div>
+        <div class="form-group">
+          <input type="password" name="confirm_password" placeholder="Confirm password" required minlength="8">
+          <span class="error-message"></span>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label style="display:flex; align-items:center; gap:0.5rem; font-weight:400; cursor:pointer;">
+            <input type="checkbox" name="terms" required>
+            I agree to the <a href="#" style="color:var(--teal);">Terms & Conditions</a>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Create Account</button>
+      </form>
+
+      <div class="auth-footer">
+        Already have an account? <a href="/login">Sign in</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+/* Dark mode overrides – applied when <html data-theme="dark"> */
+[data-theme="dark"] {
+    --bg-body: #0F172A;
+    --bg-card: #1E293B;
+    --bg-sidebar: #020617;
+    --bg-topbar: #1E293B;
+    --bg-input: #334155;
+  
+    --text-primary: #F1F5F9;
+    --text-secondary: #CBD5E1;
+    --text-on-dark: #F1F5F9;
+    --text-muted: #64748B;
+  
+    --border-color: #334155;
+    --shadow: 0 1px 3px rgba(0,0,0,0.5);
+    --shadow-md: 0 4px 6px rgba(0,0,0,0.4);
+  }
+  
+  /* Optional: tweak specific elements for better contrast */
+  [data-theme="dark"] .top-bar {
+    background: var(--bg-topbar);
+  }
+  [data-theme="dark"] .sidebar {
+    background: var(--bg-sidebar);
+  }
+  [data-theme="dark"] .balance-card {
+    background: linear-gradient(135deg, #0F766E, #0D9488); /* darker teal */
+  }
+  [data-theme="dark"] .card {
+    background: var(--bg-card);
+    color: var(--text-primary);
+  }
+  [data-theme="dark"] .transactions-table th {
+    color: var(--text-secondary);
+    border-bottom-color: var(--border-color);
+  }
+  [data-theme="dark"] .transactions-table td {
+    border-bottom-color: var(--border-color);
+  }
+  [data-theme="dark"] input,
+  [data-theme="dark"] select,
+  [data-theme="dark"] textarea {
+    background: var(--bg-input);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+  }
+  [data-theme="dark"] .auth-card {
+    background: var(--bg-card);
+  }
+  [data-theme="dark"] .login-container,
+  [data-theme="dark"] .auth-wrapper {
+    background: linear-gradient(135deg, #020617, #0F172A);
+  }

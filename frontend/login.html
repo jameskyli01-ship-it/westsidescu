@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In - WestSide SCU</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <script src="js/dark-mode.js"></script>
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <div class="logo">WestSide<span>SCU</span></div>
+      <h2>Welcome back</h2>
+      <p>Log in to your account dashboard.</p>
+
+      <a href="/login/google" class="btn btn-google" style="width:100%;">
+        <img src="https://developers.google.com/identity/images/g-logo.png" alt="Google">
+        Sign in with Google
+      </a>
+
+      <div class="divider"><span>or</span></div>
+
+      <form class="auth-form" id="loginForm" data-validate>
+        <div class="form-group">
+          <input type="email" placeholder="Email address" id="loginEmail" required>
+          <span class="error-message"></span>
+        </div>
+        <div class="form-group">
+          <input type="password" placeholder="Password" id="loginPassword" required>
+          <span class="error-message"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Sign In</button>
+      </form>
+
+      <div class="auth-footer">
+        Don't have an account? <a href="/signup.html">Sign up</a>
+      </div>
+    </div>
+  </div>
+
+  <link rel="stylesheet" href="css/form-validation.css">
+  <script src="js/form-validation.js"></script>
+  <script>
+    const loginForm = document.getElementById('loginForm');
+    loginForm.addEventListener('submit', (e) => {
+      handleFormSubmit(e, [
+        { selector: '#loginEmail', required: true, type: 'email' },
+        { selector: '#loginPassword', required: true }
+      ], () => {
+        alert('Logged in (mock). Redirecting...');
+        window.location.href = 'dashboard.html';
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statements - WestSide SCU</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/statements.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <script src="js/dark-mode.js"></script>
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="logo">WestSide<span>SCU</span></div>
+      <nav>
+        <a href="/dashboard.html">📊 Dashboard</a>
+        <a href="#">💸 Transfer</a>
+        <a href="/statements.html" class="active">📄 Statements</a>
+        <a href="/profile.html">👤 Profile</a>
+        <a href="/settings.html">⚙️ Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="top-bar">
+        <h3>Statements</h3>
+        <div class="user-area">
+          <span class="user-name">{{ user.email }}</span>
+          <button onclick="toggleDarkMode()" style="background:none;border:none;cursor:pointer;font-size:1.3rem;">🌙</button>
+          <a href="/logout" class="logout-link">Logout</a>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+        <div class="card">
+          <h3>Monthly Statements</h3>
+          <p class="card-description">Download or view your account statements.</p>
+          <div id="statements-list">
+            <!-- filled by JS -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/statements.js"></script>
+</body>
+</html>

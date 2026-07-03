@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - WestSide SCU</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <script src="js/dark-mode.js"></script>
+</head>
+<body>
+  <div class="dashboard-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">WestSide<span>SCU</span></div>
+      <nav>
+        <a href="/dashboard.html" class="active">📊 Dashboard</a>
+        <a href="#">💸 Transfer</a>
+        <a href="/statements.html">📄 Statements</a>
+        <a href="/profile.html">👤 Profile</a>
+        <a href="/settings.html">⚙️ Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+      <div class="top-bar">
+        <h3>Hello, {{ user.name }}</h3>
+        <div class="user-area">
+          <span class="user-name">{{ user.email }}</span>
+          <button onclick="toggleDarkMode()" style="background:none;border:none;cursor:pointer;font-size:1.3rem;" aria-label="Toggle dark mode">🌙</button>
+          <a href="/logout" class="logout-link">Logout</a>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+        <div class="balance-card">
+          <h2>Available Balance</h2>
+          <div class="balance-amount" id="balance">$0.00</div>
+        </div>
+
+        <div class="card">
+          <h3>Recent Transactions</h3>
+          <table class="transactions-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Amount</th>
+              </tr>
+            </thead>
+            <tbody id="txn-body">
+              <!-- filled by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

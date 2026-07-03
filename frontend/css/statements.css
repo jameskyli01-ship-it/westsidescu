@@ -1,0 +1,42 @@
+/* Statements list styling */
+.card-description {
+    color: var(--gray-600);
+    margin-bottom: 1.5rem;
+  }
+  
+  .statement-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--gray-100);
+  }
+  .statement-item:last-child {
+    border-bottom: none;
+  }
+  
+  .statement-period {
+    font-weight: 600;
+    color: var(--navy);
+  }
+  .statement-date {
+    font-size: 0.85rem;
+    color: var(--gray-600);
+    margin-top: 0.2rem;
+  }
+  
+  .download-btn {
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--teal);
+    color: var(--teal);
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 0.85rem;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .download-btn:hover {
+    background: var(--teal);
+    color: white;
+  }
