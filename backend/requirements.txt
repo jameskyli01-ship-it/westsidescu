@@ -2,3 +2,4 @@ flask
 authlib
 flask-sqlalchemy
 gunicorn
+requests
